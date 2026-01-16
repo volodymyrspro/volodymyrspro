@@ -2,6 +2,7 @@
 
 - 🔭 I’m currently working on electrical engineering
 - 💬 Ask me about electrical engineering, firmware engineering
+- 😄 Pronouns: He/him
 <!--
 **volodymyrspro/volodymyrspro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
